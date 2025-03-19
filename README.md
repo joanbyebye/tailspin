@@ -1,4 +1,4 @@
-# didactice
+# winner
 
 uGUI のオブジェクトを作成できるツールバーのエディタ拡張
 
