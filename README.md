@@ -1,4 +1,4 @@
-# winner
+# Bind_Point
 
 uGUI のオブジェクトを作成できるツールバーのエディタ拡張
 
