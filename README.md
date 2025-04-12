@@ -1,4 +1,4 @@
-# Bind_Point
+# packserver
 
 uGUI のオブジェクトを作成できるツールバーのエディタ拡張
 
