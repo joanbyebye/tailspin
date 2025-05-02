@@ -1,4 +1,4 @@
-# webscrapper
+# tailspin
 
 uGUI のオブジェクトを作成できるツールバーのエディタ拡張
 
